@@ -1,0 +1,137 @@
+/* Page wrapper */
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #F3F8F2, #F6F7EC);
+  padding: 20px;
+}
+
+/* Container */
+.login-container {
+  width: 100%;
+  max-width: 420px;   /* match screenshot width */
+}
+
+/* Card */
+.login-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 36px 32px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Top icon */
+.login-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 16px auto;
+  background: #eaf4e8;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+/* Headings */
+.welcome-text {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2f5b3c;
+  text-align: center;
+}
+
+.welcome-sub {
+  font-size: 14px;
+  color: #6b766b;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+/* Toggle bar */
+.toggle-wrapper {
+  display: flex;
+  gap: 6px;
+  background: #f1f6ee;
+  border-radius: 999px;
+  padding: 4px;
+  margin-bottom: 22px;
+}
+
+.toggle-btn {
+  flex: 1;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  color: #6b766b;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.toggle-btn.active {
+  background: #e6f1e7;
+  color: #2f5b3c;
+}
+
+/* Form */
+.form-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #4b5b4a;
+  margin-bottom: 6px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #e6ebdf;
+  margin-bottom: 18px;
+  font-size: 15px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #d7ecd9;
+  box-shadow: 0 0 0 3px rgba(215,236,217,0.2);
+}
+
+/* Button */
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  background: #2f5b3c;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 14px;
+}
+
+.submit-btn:hover {
+  opacity: 0.95;
+}
+
+/* Links */
+.links {
+  text-align: center;
+  font-size: 14px;
+  color: #6b766b;
+}
+
+.links a {
+  color: #2f5b3c;
+  text-decoration: underline;
+}

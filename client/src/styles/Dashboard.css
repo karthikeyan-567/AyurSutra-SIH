@@ -1,0 +1,243 @@
+/* 🌿 Modern AyurSutra Dashboard Design */
+
+/* Global Layout */
+.dash-root {
+  display: flex;
+  min-height: 100vh;
+  background: #f9faf7;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1f2d27;
+}
+
+/* Sidebar */
+.dash-sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #f4faf4, #edf5ef);
+  border-right: 1px solid rgba(0,0,0,0.05);
+  padding: 28px 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+.brand-icon {
+  width: 40px; height: 40px;
+  background: #e2f2e6;
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+}
+.brand-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2f5b3c;
+}
+
+/* Sidebar Nav */
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.nav-item {
+  padding: 12px 14px;
+  border-radius: 10px;
+  color: #2f5b3c;
+  font-size: 15px;
+  display: flex; align-items: center; gap: 10px;
+  transition: 0.2s;
+  cursor: pointer;
+}
+.nav-item:hover {
+  background: rgba(47,91,60,0.08);
+  transform: translateX(4px);
+}
+.nav-item.active {
+  background: #2f5b3c;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Main Content */
+.dash-main {
+  flex: 1;
+  padding: 30px 40px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Header */
+.dash-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.greeting {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2f5b3c;
+}
+.subtitle {
+  font-size: 14px;
+  color: #6b776d;
+}
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.icon-btn {
+  background: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  position: relative;
+}
+.icon-btn .badge {
+  position: absolute;
+  top: -6px; right: -6px;
+  background: #e63946;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 11px;
+  padding: 2px 6px;
+}
+.profile {
+  background: #2f5b3c;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+/* Stats Cards */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.stat-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+.stat-title { font-size: 13px; color:#666; }
+.stat-value { font-size: 22px; font-weight: 700; color:#2f5b3c; margin-top: 4px; }
+.stat-note { font-size: 12px; color:#888; margin-top: 4px; }
+
+/* Content Row */
+.content-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.05);
+}
+
+/* Sessions */
+.sessions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 10px;
+}
+.session-item {
+  display: flex; justify-content: space-between; align-items: center;
+  background: #f8f9f7;
+  border-radius: 12px;
+  padding: 12px;
+  transition: 0.2s;
+}
+.session-item:hover { background: #edf5ef; }
+.session-left { display:flex; gap:12px; align-items:center; }
+.status-dot { width: 10px; height: 10px; border-radius: 50%; }
+.status-dot.green { background: #2f9a4a; }
+.status-dot.dark { background: #2f5b3c; }
+.session-name { font-weight: 600; color:#233427; }
+.session-therapy { font-size: 13px; color:#666; }
+.session-right { text-align: right; }
+.session-time { font-size: 13px; color:#666; }
+.pill {
+  font-size: 12px; padding: 3px 10px; border-radius: 20px;
+}
+.pill-blue { background: #e7f0ff; color: #2563a6; }
+.pill-green { background: #e6f9eb; color: #2f7f50; }
+
+/* Quick Actions */
+.quick-actions button {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+.quick-actions .primary-action {
+  background: #2f5b3c;
+  color: #fff;
+}
+.quick-actions .primary-action:hover {
+  background: #3d7f50;
+}
+.quick-actions .action {
+  background: #f2f4f2;
+  color: #2f5b3c;
+}
+.quick-actions .action:hover {
+  background: #e2e9e4;
+}
+
+/* Notifications */
+.notifications-list { display:flex; flex-direction:column; gap:12px; }
+.notification {
+  background: #f8f9f7;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  color: #333;
+}
+.notif-time { font-size: 12px; color: #777; margin-top: 4px; }
+
+/* Progress */
+.progress-row { margin-bottom: 14px; }
+.progress-label { display:flex; justify-content:space-between; font-size:13px; margin-bottom:6px; }
+.progress-bar {
+  height: 10px; border-radius: 999px; background: #edf1ee; overflow:hidden;
+}
+.progress-fill { height:100%; border-radius: 999px; background: linear-gradient(90deg,#2f5b3c,#6dc4c4); }
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .stats-row { grid-template-columns: repeat(2,1fr); }
+  .content-row { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .dash-root { flex-direction: column; }
+  .dash-sidebar { width: 100%; flex-direction: row; overflow-x: auto; }
+  .nav { flex-direction: row; gap: 20px; }
+}
